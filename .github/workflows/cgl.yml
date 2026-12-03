@@ -6,4 +6,6 @@ on:
 
 jobs:
   cgl:
-    uses: konradmichalik/reusable-github-actions/.github/workflows/cgl.yml@c460c0166a646cb65fd059c8d2f7d895ff3c787b # 0.1.0
+    uses: konradmichalik/reusable-github-actions/.github/workflows/cgl.yml@21f96a9f6acbd5c07ae8895aec8194daa9cc35d5 # 1.1.0
+    with:
+      php-version: '8.4'
